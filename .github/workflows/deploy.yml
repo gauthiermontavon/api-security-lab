@@ -6,7 +6,7 @@ on:
       ref:
         description: "Tag, branch or commit to deploy"
         required: true
-        default: "main"
+        default: "master"
 
 jobs:
   deploy:
